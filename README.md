@@ -15,8 +15,6 @@ Pong is my first game ever created with Love2D and Lua.
 - Docstring
 
 ### Game
-[](./examples/image1.png)
-
-[](./examples/image3.png)
-
-[](./examples/image2.png)
+<img src="./examples/image1.png" width="70%" style="margin-bottom: 12px">
+<img src="./examples/image3.png" width="70%" style="margin-bottom: 12px">
+<img src="./examples/image2.png" width="70%" style="margin-bottom: 12px">
